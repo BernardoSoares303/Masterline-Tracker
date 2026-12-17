@@ -20,3 +20,7 @@ HTML, CSS e JavaScript em um único arquivo.
 ## Créditos
 Lista baseada no Fisch Calculator e na Fisch Wiki (dezembro de 2026).
 Projeto de fã, sem vínculo com o Roblox ou os criadores do Fisch.
+
+## Link
+
+https://bernardosoares303.github.io/Masterline-Tracker/
